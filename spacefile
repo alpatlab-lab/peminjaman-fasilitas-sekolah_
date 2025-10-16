@@ -1,0 +1,4 @@
+name: peminjaman-fasilitas-sekolah
+description: Aplikasi peminjaman fasilitas sekolah berbasis Flask
+type: web
+run: python app.py
