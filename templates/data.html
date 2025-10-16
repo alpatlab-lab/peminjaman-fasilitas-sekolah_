@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Data Peminjam</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h1 style="text-align:center; margin-top:20px;">Data Siswa Peminjam Fasilitas</h1>
+    {% if entries %}
+        <table>
+            <thead>
+                <tr>
+                    <th>Nama</th>
+                    <th>Kelas</th>
+                    <th>Barang</th>
+                    <th>Tanggal Pinjam</th>
+                    <th>Tanggal Kembali</th>
+                    <th>Catatan</th>
+                </tr>
+            </thead>
+            <tbody>
+            {% for e in entries %}
+                <tr>
+                    <td>{{ e['nama'] }}</td>
+                    <td>{{ e['kelas'] }}</td>
+                    <td>{{ e['barang'] }}</td>
+                    <td>{{ e['tanggal_pinjam'] }}</td>
+                    <td>{{ e['tanggal_kembali'] }}</td>
+                    <td>{{ e['catatan'] }}</td>
+                </tr>
+            {% endfor %}
+            </tbody>
+        </table>
+    {% else %}
+        <p style="text-align:center; margin-top:20px;">Belum ada data peminjam.</p>
+    {% endif %}
+    <p style="text-align:center;"><a href="{{ url_for('index') }}">← Kembali</a></p>
+</body>
+</html>

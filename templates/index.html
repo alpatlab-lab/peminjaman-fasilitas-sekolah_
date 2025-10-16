@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Peminjaman Fasilitas Sekolah</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="pentagon">
+        <h1>Peminjaman Fasilitas Sekolah</h1>
+        <p class="desc">Website ini digunakan untuk mengelola peminjaman berbagai fasilitas sekolah oleh siswa secara mudah dan cepat.</p>
+        <div class="button-container">
+            <a class="btn" href="{{ url_for('formulir') }}">Formulir Peminjam</a>
+            <a class="btn" href="{{ url_for('barang') }}">Daftar Barang</a>
+            <a class="btn" href="{{ url_for('data') }}">Data Peminjam</a>
+        </div>
+    </div>
+</body>
+</html>

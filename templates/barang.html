@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Daftar Barang</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="form-box">
+        <h1>Daftar Barang yang Dapat Dipinjam</h1>
+        <ul>
+            <li>Proyektor</li>
+            <li>Speaker</li>
+            <li>Microphone</li>
+            <li>Laptop (pool sekolah)</li>
+            <li>Alat laboratorium dasar</li>
+        </ul>
+        <p><a href="{{ url_for('index') }}">← Kembali</a></p>
+    </div>
+</body>
+</html>

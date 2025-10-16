@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Formulir Peminjam</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="form-box">
+        <h1>Formulir Peminjam Siswa</h1>
+        <form method="post" action="{{ url_for('formulir') }}">
+            <label for="nama">Nama Lengkap</label>
+            <input type="text" id="nama" name="nama" required>
+
+            <label for="kelas">Kelas</label>
+            <input type="text" id="kelas" name="kelas" required>
+
+            <label for="barang">Barang / Fasilitas yang Dipinjam</label>
+            <input type="text" id="barang" name="barang" required>
+
+            <label for="tanggal_pinjam">Tanggal Pinjam</label>
+            <input type="date" id="tanggal_pinjam" name="tanggal_pinjam" required>
+
+            <label for="tanggal_kembali">Tanggal Kembali</label>
+            <input type="date" id="tanggal_kembali" name="tanggal_kembali">
+
+            <label for="catatan">Catatan (opsional)</label>
+            <textarea id="catatan" name="catatan" rows="3"></textarea>
+
+            <input type="submit" value="Kirim Formulir">
+        </form>
+        <p><a href="{{ url_for('index') }}">← Kembali</a></p>
+    </div>
+</body>
+</html>
